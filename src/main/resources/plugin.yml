@@ -1,5 +1,16 @@
+
 name: MaceSwordProgression
 version: 1.0.0
 main: com.osman.macesword.MaceSwordProgression
 api-version: '1.21'
 description: Kill-based sword and mace progression
+
+commands:
+  msp:
+    description: View or reset weapon progression
+    usage: /msp
+
+permissions:
+  msp.admin:
+    description: Allows resetting player progression
+    default: op

@@ -45,7 +45,7 @@ public class MaceSwordProgression extends JavaPlugin implements Listener {
         levelKey = new NamespacedKey(this, "level");
         typeKey = new NamespacedKey(this, "type");
 
-        saveDefaultConfig();
+
         getServer().getPluginManager().registerEvents(this, this);
 
         getLogger().info("MaceSwordProgression enabled!");
